@@ -171,6 +171,10 @@
       "types": "./src/scheduledTaskWorktree.ts",
       "default": "./src/scheduledTaskWorktree.ts"
     },
+    "./p2p": {
+      "types": "./src/p2p/transport.ts",
+      "default": "./src/p2p/transport.ts"
+    },
     "./connection": {
       "types": "./src/connection/index.ts",
       "default": "./src/connection/index.ts"
